@@ -1,9 +1,8 @@
 use crate::util::read_with_unknown_encoding;
-use anyhow::{Error, Result};
+use anyhow::Result;
 use lexpr::Value;
-use pest::Parser;
 use pest_derive::Parser;
-use std::collections::{HashMap, HashSet};
+use std::collections::HashSet;
 use std::path::Path;
 
 pub struct KicadFile {
